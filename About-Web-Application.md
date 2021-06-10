@@ -2,7 +2,9 @@
 각 페이지 별로 설명을 정리해두었습니다.  
 
 ## 로그인 페이지
+https://github.com/SongDaeSun/e-learning-system/wiki/Login
 ## 회원가입 페이지
+https://github.com/SongDaeSun/e-learning-system/wiki/Register
 ## AppBar Component
 ## 강의 목록 열람&작성 페이지
 ## 강의별 게시물 열람&작성 페이지
