@@ -37,3 +37,6 @@ password : prof234
 
 ID : prof3  
 password : prof345  
+
+## Collection간의 relation
+다른 Collection에서는 주로 userId의 값을 저장해둡니다.
