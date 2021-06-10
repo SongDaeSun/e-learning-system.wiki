@@ -7,3 +7,4 @@
 - hosting : netlify
 
 ## Server
+- mongodb atlas
