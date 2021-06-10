@@ -8,3 +8,4 @@
 
 ## Server
 - mongodb atlas
+- hosting : heroku
