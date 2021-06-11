@@ -17,3 +17,4 @@
 - 최근에 업데이트된 순서대로 강의들이 나옵니다.
 - 학수번호에 의해서 강의의 썸네일 이미지가 해당 대학의 상징물로 변경됩니다.  
 사용가능한 학수번호와 대학에 대한 더 자세한 정보는 아래 링크에서 확인하세요.  
+https://github.com/SongDaeSun/e-learning-system/wiki/course-thumbnail
